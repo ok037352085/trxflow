@@ -1,0 +1,105 @@
+.advanced_content h4 {
+    padding: 2rem 0;
+}
+
+.advanced_content ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 4rem 0;
+    gap: 4rem;
+    list-style: none;
+}
+
+.advanced_content li {
+    font-size: 24px;
+    position: relative;
+    cursor: default;
+    border-bottom: 4px solid #08A7C7;
+    width: 100%;
+}
+
+.advanced_content li span {
+    display: inline-block;
+    transition: none;
+}
+
+.advanced_content li::after {
+    content: attr(data-text);
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    opacity: 0;
+    transform: translateY(15px);
+    transition: transform 1s ease, opacity 1s ease;
+    pointer-events: none;
+}
+
+.advanced_content li:hover span {
+    opacity: 0;
+    transition: 0.1s;
+}
+
+.advanced_content li:hover::after {
+    opacity: 1;
+    transform: translateY(0);
+    transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+.advanced_content li:not(:hover) {
+    opacity: 1;
+    transition: none;
+}
+
+.advanced_content li:not(:hover)::after {
+    opacity: 0;
+    transform: translateY(10px);
+    transition: none;
+}
+
+.advanced_content h5 {
+    text-align: center;
+    color: #999;
+}
+
+.advanced_button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 4rem 0;
+}
+
+.advanced_button button {
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.advanced_button button:hover {
+    box-shadow: 0 0 16px 0.1px #08A7C7;
+    transform: scale(1.02);
+    transition: 0.2s ease;
+}
+
+.advanced_button button:first-child {
+    background-color: #fff;
+    color: #000;
+}
+
+.advanced_button button:last-child {
+    background: linear-gradient(0deg,rgb(56, 56, 56) 20%, rgb(19, 18, 18) 100%);
+    color: #fff;
+}
+
+@media (max-width: 600px) {
+    .advanced_button {
+        flex-direction: column;
+    }
+
+    .advanced_button button {
+        width: 100%;
+    }
+}

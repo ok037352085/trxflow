@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Momo+Trust+Display&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="Header.css">
+    <link rel="stylesheet" href="Hero.css">
+    <link rel="stylesheet" href="StatsBar.css">
+    <link rel="stylesheet" href="TronMarket.css">
+    <link rel="stylesheet" href="Whytrxflow.css">
+    <link rel="stylesheet" href="WhatTrxFlowDo.css">
+    <link rel="stylesheet" href="SuitableTrxFlow.css">
+    <link rel="stylesheet" href="TechTimeline.css">
+    <link rel="stylesheet" href="Advanced.css">
+    <link rel="stylesheet" href="FAQ.css">
+    <link rel="stylesheet" href="Footer.css">
+    <script src="script.js"></script>
+    <title>Document</title>
+</head>
+<body>
+  <div class='website-container'>
+    <div class="top-glow-area">
+      <div class="top-glow-1"></div>
+    </div>
+    <header id="mainHeader">
+      <div class="menu_area">
+        <div class="website_icon">
+          <img src="#" alt="TRXflow.ai" />
+        </div>
+
+            <!-- 桌機選單 -->
+            <div class="nav_center desktop_only">
+            <nav class="nav_menu">
+                <a href="#">首頁</a>
+                <a href="#">能量服務</a>
+                <a href="#">節點與技術架構</a>
+                <a href="#market">能量市場機制</a>
+                <a href="#suit">使用情境</a>
+                <a href="#faq">常見問題</a>
+            </nav>
+            </div>
+
+            <!-- 桌機按鈕 -->
+            <div class="auth_right desktop_only">
+            <div class="auth_buttons">
+                <button class="login">登入</button>
+                <button class="signup">開始使用 TRXFlow</button>
+            </div>
+            </div>
+
+            <!-- 漢堡選單 (手機顯示) -->
+            <div class="hamburger mobile_only">
+            <i class="fa-solid fa-bars"></i>
+            </div>
+
+            <!-- 手機選單 -->
+            <div class="mobile_menu">
+                <nav class="nav_menu">
+                    <a href="#">首頁</a>
+                    <a href="#">能量服務</a>
+                    <a href="#">節點與技術架構</a>
+                    <a href="#">能量市場機制</a>
+                    <a href="#">使用情境</a>
+                    <a href="#">常見問題</a>
+                </nav>
+                <div class="auth_buttons">
+                    <button class="login">Login</button>
+                    <button class="signup">開始使用 TRXFlow</button>
+                </div>
+            </div>
+        </div>
+    </header>
+        <!-- 遮罩 -->
+      <div class="overlay"></div>
+      <div class="header-area"></div>
+      <canvas id="snow"></canvas>
+      <div class="content-section">
+        <!-- 區塊01 -->
+        <div class=" app-container hero-section">
+          <div class='section01-title'>
+            <span>TRON 生態鏈上技術服務</span>
+            <h1>讓 TRX 能量真正「流動」<br />把鏈上成本變成長期收入來源</h1>
+            <p>TRXFlow 專注於 TRON 能量租借、節點資源調度與自動兌幣服務。<br />
+                我們把分散在各處的兌換窗口與能量需求，整合成一套可視化、可調度的技術平台，<br />
+                讓你在降低鏈上手續費的同時，參與由龐大交易需求所產生的資源回饋。
+            </p>
+          </div>
+          <div class="top_button">
+            <button onclick="location.href='/login.html'">開始使用 TRXFlow</button>
+            <button><a href="#market">了解能量市場機制？</a></button>
+          </div>
+          <div class="trust_text">
+            <p>已累積超過 <span style="font-weight: 600;">1,000+ 個平台與 TG 機器人窗口接入 TRXFlow ・</span> 自 2018 年起深耕 TRON 能量與節點市場</p>
+          </div>
+        </div>
+
+        <!-- 區塊02 -->
+        <div class="app-container stats_Bar_section">
+          <div class="stats_section_01">
+            <div class="marquee-wrapper">
+              <div class="tron_data">
+
+                  <div class="tron_item">
+                    <p>TRX流通總量約：</p>
+                    <span>000,000</span>
+                  </div>
+
+                  <div class="tron_item">
+                    <p>全網 TRX 質押比例：</p>
+                    <span>000,000</span>
+                  </div>
+  
+                  <div class="tron_item">
+                    <p>過去 24 小時 TRON 鏈上能量消耗：</p>
+                    <span>000,000</span>
+                  </div>
+                           
+              </div>
+              <div class="tron_data">
+
+                  <div class="tron_item">
+                    <p>TRX流通總量約：</p>
+                    <span>000,000</span>
+                  </div>
+
+                  <div class="tron_item">
+                    <p>全網 TRX 質押比例：</p>
+                    <span>000,000</span>
+                  </div>
+  
+                  <div class="tron_item">
+                    <p>過去 24 小時 TRON 鏈上能量消耗：</p>
+                    <span>000,000</span>
+                  </div>
+
+              </div>
+            </div>
+          </div>
+          <div class="stats_section_02">
+            <div class="marquee-wrapper2">
+              <div class="trxflow_data">
+                <div class="trxflow_item">
+                  <p>持續運行中的節點與兌換窗口</p>
+                  <span>1000+</span>
+                </div>
+                <div class="trxflow_item">
+                  <p>每日平均調度能量：</p>
+                  <span>000,000</span>
+                </div>
+                <div class="trxflow_item">
+                  <p>已為用戶節省燃料成本超過</p>
+                  <span>0000 TRX </span>
+                </div>
+                <div class="trxflow_item">
+                  <p>節點運行穩定度：</p>
+                  <span>99.99%</span>
+                </div>
+              </div>
+             <div class="trxflow_data">
+                <div class="trxflow_item">
+                  <p>持續運行中的節點與兌換窗口</p>
+                  <span>1000+</span>
+                </div>
+                <div class="trxflow_item">
+                  <p>每日平均調度能量：</p>
+                  <span>000,000</span>
+                </div>
+                <div class="trxflow_item">
+                  <p>已為用戶節省燃料成本超過</p>
+                  <span>0000 TRX </span>
+                </div>
+                <div class="trxflow_item">
+                  <p>節點運行穩定度：</p>
+                  <span>99.99%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 區塊03 -->
+        <div class="app-container tron_market_section" id="market">
+          <h2>TRON 能量市場怎麼產生收入？</h2>
+          <p>(這邊要先搞懂服務收入是如何產生的)</p>
+          <div class="income_cards row align-items-stretch gap-5">
+            <div class="income_card col-12 col-xl-3">
+              <p class="card_title">頻繁交易需要能量，願意付「省時間費」</p>
+              <span>在 TRON 上大量轉帳、交易、跑單的用戶，每天都在消耗能量。<br />
+                    為了確保交易不中斷，他們會向穩定供應能量的節點或平台付費租借，<br />
+                    這些「手續費節省」與「時間價值」，是第一層收入來源。
+              </span>
+            </div>
+            <div class="income_card col-12 col-xl-3">
+              <p class="card_title">USDT ⇄ TRX 兌換的價差與流動性需求</p>
+              <span>不同場景下，大家對 USDT 和 TRX 的即時需求不一樣：<br />
+                    有人急著把 USDT 換成 TRX 付手續費，有人需要把 TRX 轉回 USDT。<br />
+                    在大量、反覆的兌換中，會自然產生合理的價差與服務費，形成第二層收入。
+              </span>
+            </div>
+            <div class="income_card col-12 col-xl-3">
+              <p class="card_title">節點投票與長期質押，產生穩定分潤</p>
+              <span>將 TRX 長期質押在節點上，會持續產生鏈上分潤。<br />
+                    當質押規模足夠大、分散在多個節點，就能平滑單一節點波動，<br />
+                    讓整體回饋趨於穩定，形成第三層收入來源。
+              </span>
+            </div>
+          </div>
+          <div class="completion">
+            <p>市場上你看到的 TRX 能量租借平台、USDT/ TRX 兌換機器人，<br />
+              本質都是在幫「有急迫需求的人」處理能量與兌換，<br />
+              透過租借費用、價差與節點分潤，在時間拉長後形成穩定收入。<br />
+              TRXFlow 做的事情，是把這些分散的需求整合起來，放大規模、降低風險。<br />
+              語氣限制：此區僅講「收入來源結構」，不講任何固定利率或保證結果。
+            </p>
+          </div>
+        </div>
+
+        <!-- 區塊04 -->
+        <div class="app-container why_trxflow">
+          <h2>從 2018 年的單一節點，到 1000+ 平台與機器人共用的調度系統</h2>
+          <div class="why_items">
+            <div class="why_item time_exp">
+              <p class="why_item_title">時間與經驗</p>
+              <p class="why_item_text">
+                自 2018 年起，我們就開始參與 TRON 鏈上的質押與能量市場。<br />
+                一開始只是為了降低自己的手續費與交易成本，<br />
+                隨著節點與合作夥伴增加，逐步擴展為多節點、多平台的能量與兌換調度系統。
+              </p>
+            </div>
+            <div class="why_item scale_window">
+              <p class="why_item_title">規模與「1000+ 窗口」</p>
+              <p class="why_item_text">
+                目前已有超過 1,000+ 個平台與 TG 機器人窗口，透過 TRXFlow 來調度能量與兌換流量。<br />
+                這代表我們看到的，不是單一社群或單一盤的狀況，<br />
+                而是整個 TRON 生態中，橫跨不同場景的真實交易需求。<br />
+                規模夠大，才能在波動中平均風險，同時維持相對穩定的整體收入表現。
+              </p>
+            </div>
+            <div class="why_item AI_strategy">
+              <p class="why_item_title">AI / 策略優化能力</p>
+              <p class="why_item_text">
+                在多年實際運營數據的基礎上，TRXFlow 導入策略引擎與 AI 模型，<br />
+                預估不同時段的能量需求、兌換量與節點回饋表現，<br />
+                自動調整能量出租比例、兌換價差與節點分配。<br />
+                對外來看，是一個簡單的「租借 / 兌換服務」，<br />
+                對內則是一套持續運轉的風險控制與資源調度系統。
+              </p>
+            </div>
+            <div class="why_item feedback">
+              <p class="why_item_title"> 收斂句（鋪向之後的「資源回饋」）</p>
+              <p class="why_item_text">
+                也因為有這樣的規模與調度能力，我們才有條件，<br />
+                在不承諾任何固定報酬的前提下，<br />
+                將部分穩定的鏈上服務收入，以「資源回饋」的形式分享給參與者。<br />
+                （詳細機制僅在登入後的進階頁面說明。）
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 區塊05 -->
+        <div class="app-container what_trxflow_do">
+          <h2>一個入口，管理你在 TRON 上的能量、節點、兌換與專屬機器人</h1>
+          <div class="trxflow_function_cards">
+            <div class="row align-items-stretch g-5">
+              <div class="col-12 col-xxl-6 d-flex">
+                <div class="function_card flex-fill">
+                  <p>TRX 能量租借服務</p>
+                  <span>
+                    依照實際交易頻率，自動為你配置適合的能量，<br />
+                    降低頻繁轉帳與合約操作時的鏈上燃料成本。
+                  </span>
+                </div>
+              </div>
+              <div class="col-12 col-xxl-6 d-flex">
+                <div class="function_card flex-fill">
+                  <p>USDT ⇄ TRX 自動兌幣服務</p>
+                  <span>
+                    透過 TRXFlow 的兌換引擎，快速完成 USDT 與 TRX 的兌換與代收，<br />
+                    適合需要穩定流量與結算能力的平台與團隊。
+                  </span>
+                </div>
+              </div>
+              <div class="col-12 col-xxl-6 d-flex">
+                <div class="function_card flex-fill">
+                  <p>專屬 TG 兌幣機器人（進階服務）</p>
+                  <span>
+                    想經營自己的 TRX / USDT 兌換窗口？<br />
+                    TRXFlow 提供白牌 TG 機器人與後台管理介面，<br />
+                    由我們負責鏈上結算與能量調度，你專注在社群與客戶經營。<br />
+                    （進階用戶可申請開通，詳細方案僅在登入後說明。）
+                  </span>
+                </div>
+              </div>
+              <div class="col-12 col-xxl-6 d-flex">
+                <div class="function_card flex-fill">
+                  <p>節點投票與資源調度</p>
+                  <span>
+                    集中管理你的 TRX 資產，由系統自動分散到多個節點，<br />
+                    在控制風險的前提下，爭取更穩定的節點分潤表現。
+                  </span>
+                </div>
+              </div>
+              <div class="col-12 col-xxl-6 d-flex">
+                <div class="function_card flex-fill">
+                  <p>策略儀表板與報表</p>
+                  <span>
+                    查看能量使用效率、節點回饋與兌換量，<br />
+                    讓你了解 TRX 在背後是如何被運用與調度。
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 區塊06 -->
+        <div class="app-container suitable_trxflow" id="suit">
+          <h2>誰適合使用 TRXFlow？</h2>
+          <div class="character_cards row align-items-stretch gap-4">
+            <div class="suit_card col">
+              <h5 class="suit_card_title">高頻轉帳與交易玩家</h5>
+              <span>
+                每天在 TRON 上轉帳、打單、跑任務，<br />
+                希望在確保交易順暢的前提下，把燃料成本壓到最低。
+              </span>
+            </div>
+            <div class="suit_card col">
+              <h5 class="suit_card_title">場外商家與資金調度方</h5>
+              <span>
+                有大量 USDT / TRX 收付往來，<br />
+                需要穩定、安全、可追蹤的兌換與代收工具。
+              </span>
+            </div>
+            <div class="suit_card col">
+              <h5 class="card-title">TRX 長期持有者與節點參與者</h5>
+              <span class="suit_card_text">
+                手上有一定數量 TRX，<br />
+                想透過節點、能量與資源調度，建立長期鏈上現金流。
+              </span>
+            </div>
+            <div class="suit_card col">
+              <h5 class="suit_card_title">Web3 工具與代理平台</h5>
+              <span>
+                希望把 TRX 能量與兌換能力，<br />
+                直接嵌入自家產品或服務。
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 區塊07 -->
+        <div class="app-container tech_timeline">
+          <div class="trxflow_tech">
+            <h2>TRXFlow 技術架構</h2>
+            <h5>使用者錢包/平台/TG Bot</h5>
+            <ul>
+              <li data-text="TRXFlow 資源調度引擎"><span>TRXFlow 資源調度引擎</span></li>
+              <li data-text="即時監控能量需求與行情"><span>即時監控能量需求與行情</span></li>
+              <li data-text="分散節點風險，調整資源配置"><span>分散節點風險，調整資源配置</span></li>
+              <li data-text="聚合多來源兌換與手續費收入"><span>聚合多來源兌換與手續費收入</span></li>
+            </ul>
+          </div>
+          <div class="trxflow_timeline">
+            <h2>品牌歷程時間軸</h2>
+            <ul>
+              <li>2018 — 開始在 TRON 鏈質押 TRX、參與節點與能量市場</li>
+              <i class="fa-solid fa-arrow-down" style="color: #333"></i>
+              <li>2020 — 建立多節點協作與資源調度模型</li>
+              <i class="fa-solid fa-arrow-down" style="color: #555"></i>
+              <li>2023 — 上線自動兌幣系統與 Telegram 機器人</li>
+              <i class="fa-solid fa-arrow-down" style="color: #777"></i>
+              <li>2025 — TRXFlow 正式整合為一站式 TRON 生態技術服務平台</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 區塊08 -->
+        <div class="app-container advanced_section">
+          <h2>想更深入了解 TRX 如何為你帶來「長期現金流」？</h2>
+          <div class="advanced_content">
+            <h4>在 TRXFlow 的進階解析中，我們會拆解：</h4>
+            <ul>
+              <li data-text="TRON 能量市場與節點分潤的實際數據"><span>TRON 能量市場與節點分潤的實際數據</span></li>
+              <li data-text="多節點、多窗口如何分散風險"><span>多節點、多窗口如何分散風險</span></li>
+              <li data-text="為何穩定的鏈上服務收入，可以轉化為長期資源回饋"><span>為何穩定的鏈上服務收入，可以轉化為長期資源回饋</span></li>
+            </ul>
+            <h5>相關內容僅對登入會員開放，並以技術與數據為主，不構成任何投資建議。</h5>
+          </div>
+          <div class="advanced_button">
+            <button onclick="location.href='/login.html'">登入查看進階解析</button>
+            <button>先體驗 TRX 能量服務</button>
+          </div>
+        </div>
+
+        <!-- 區塊09 -->
+        <div class='app-container' id="faq">
+            <div class="faq_item">
+              <h2>FAQ</h2>
+                <div class="faq_question">
+                    <span>TRXFlow 的收入主要從哪裡來？</span>
+                    <button class="toggle_btn">
+                        <i class="fa-solid fa-plus faq_icon"></i>
+                    </button>
+                </div>
+                <div class="faq_answer_wrapper">
+                    <div class="faq_answer">
+                      <h5>TRXFlow核心收入來自三個部分：</h5>
+                      <ul>
+                        <li>為高頻交易與轉帳用戶提供能量租借服務的手續費</li>
+                        <li>USDT ⇄ TRX 兌換過程中的合理價差與服務費</li>
+                        <li>TRX 長期質押與節點參與所產生的鏈上分潤</li>
+                      </ul>
+                      <h6> 我們透過多節點、多窗口的方式分散風險，再將部分穩定收入，以資源回饋的形式分享給參與者。</h6>
+                    </div>
+                </div>
+            </div>
+            <div class="faq_item">
+                <div class="faq_question">
+                    <span>市場上也有很多 TRX 能量租借和兌幣機器人，你們有什麼不同？</span>
+                    <button class="toggle_btn">
+                        <i class="fa-solid fa-plus faq_icon"></i>
+                    </button>
+                </div>
+                <div class="faq_answer_wrapper">
+                    <div class="faq_answer">
+                      <p>多數服務僅面向單一社群或單一平台，看到的是局部需求。</p>
+                      <p>TRXFlow 自 2018 年起深耕 TRON 能量市場，目前已串接超過 1,000+ 個平台與 TG 窗口，</p>
+                      <p>將多方需求集中到同一套資源調度系統，搭配策略與 AI 模型優化，</p>
+                      <p>在規模化的前提下追求更穩定的整體表現。</p>
+                    </div>
+                </div>
+            </div>
+            <div class="faq_item">
+                <div class="faq_question">
+                    <span>TRXFlow 到底是什麼？你們算交易所還是投資平台？</span>
+                    <button class="toggle_btn">
+                        <i class="fa-solid fa-plus faq_icon"></i>
+                    </button>
+                </div>
+                <div class="faq_answer_wrapper">
+                    <div class="faq_answer">
+                      <p>TRXFlow 是一套專門針對 TRON 生態的「鏈上技術與資源調度服務」，</p>
+                      <p>幫用戶處理能量租借、USDT ⇄ TRX 兌換、節點管理與 TG Bot 等工具接入。</p>
+                      <p>我們不是交易所，也不是理財平台，不替用戶做主觀投資決策，也不提供報酬保證，</p>
+                      <p>目標是讓已有 TRX/USDT 使用需求的用戶，能更有效率地運用鏈上資源。</p>
+                    </div>
+                </div>
+            </div>
+            <div class="faq_item">
+                <div class="faq_question">
+                    <span>使用 TRXFlow，需要把資產全部轉到你們那邊嗎？</span>
+                    <button class="toggle_btn">
+                        <i class="fa-solid fa-plus faq_icon"></i>
+                    </button>
+                </div>
+                <div class="faq_answer_wrapper">
+                    <div class="faq_answer">
+                      <p>不需要把所有資產「交給平台保管」。</p>
+                      <p>依不同服務類型，TRXFlow 會透過智能合約或指定地址，協助完成能量租借、兌換或節點參與，</p>
+                      <p>每一步授權都會在操作前清楚顯示，實際資產狀態仍以 TRON 公鏈紀錄為準。</p>
+                      <p>用戶可隨時自行到鏈上查驗紀錄，並依自身風險偏好決定使用範圍。</p>
+                    </div>
+                </div>
+            </div>
+            <div class="faq_item">
+                <div class="faq_question">
+                    <span>如果 TRON 網路壅塞、手續費飆高，你們會怎麼處理？</span>
+                    <button class="toggle_btn">
+                        <i class="fa-solid fa-plus faq_icon"></i>
+                    </button>
+                </div>
+                <div class="faq_answer_wrapper">
+                    <div class="faq_answer">
+                      <p>當鏈上壅塞或能量價格異常時，TRXFlow 的調度系統會調整能量出租比例與兌換策略，</p>
+                      <p>在可行範圍內優先確保已啟用服務的穩定運作。</p>
+                      <p>在極端情況下，部分服務可能暫時限流或調整費率，相關異動會透過介面提示或公告說明。</p>
+                      <p>所有調整的核心原則，是在風險可控的前提下維持系統長期運作。</p>
+                    </div>
+                </div>
+            </div>
+            <div class="faq_item">
+                <div class="faq_question">
+                    <span>專屬 TG 兌幣機器人是怎麼運作的？會不會有安全問題？</span>
+                    <button class="toggle_btn">
+                        <i class="fa-solid fa-plus faq_icon"></i>
+                    </button>
+                </div>
+                <div class="faq_answer_wrapper">
+                    <div class="faq_answer">
+                      <p>專屬 TG 機器人是 TRXFlow 提供的「白牌工具服務」，</p>
+                      <p> 你可以把它掛在自己的社群或頻道，讓成員用指令完成 USDT ⇄ TRX 兌換與代收。</p>
+                      <p>機器人本身不保存你的私鑰，實際結算與能量調度由 TRXFlow 的後端系統處理，</p>
+                      <p>所有相關操作都會走 TRON 鏈上流程，用戶仍可透過鏈上紀錄自行追蹤與對帳。</p>
+                      <p>我們建議在啟用前先了解機器人權限與使用範圍，再依自身情況決定如何對外提供服務。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 區塊10 -->
+        <div class="app-container footer_disclaimer">
+          <div class="disclaimer">
+            <h2>免責聲明</h2>
+            <ul>
+              <li>TRXFlow 專注於提供 TRON 公鏈相關的鏈上技術與資源調度服務，</li>
+              <li>包含能量租借、節點管理、自動兌幣與工具系統等功能。</li>
+              <li>本網站所有內容僅供技術資訊與產品介紹之用，</li>
+              <li>不構成任何形式的投資建議、報酬承諾或保證收益。</li>
+              <li>請使用者在理解相關風險後，自主決定是否使用本服務。</li>
+            </ul>
+          </div>
+          <div class="footer">
+            <div class="contact">
+              <h2>聯絡方式：Email / TG / X (Twitter)</h2>
+              <ul>
+                <li>Email：</li>
+                <li>TG：</li>
+                <li>X (Twitter)：</li>
+              </ul>
+            </div>
+            <div>服務條款/隱私權政策連結</div>
+            <div>版權宣告：© TRXFlow, All rights reserved.</div>
+          </div>
+        </div>
+        </div>
+      </div>
+    </div>
+</body>
+</html>

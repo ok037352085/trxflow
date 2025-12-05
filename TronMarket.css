@@ -1,0 +1,35 @@
+.tron_market_section {
+    text-align: center;
+}
+
+.income_cards {
+    padding: 4rem 0;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.income_card {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    border-radius: 20px;
+    box-shadow: 0px 0px 8px 0.1px #08A7C7;
+    background: #111;
+}
+
+.income_card:hover {
+    box-shadow: 0 0 16px 0.1px #08A7C7;
+    transition: 0.4s ease-in-out;
+}
+
+.income_card p {
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.income_card span {
+    padding: 2rem 0;
+    font-size: 16px;
+}

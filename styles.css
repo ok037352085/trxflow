@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: #fff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #000;
+}
+ a {
+  color: #fff;
+  text-decoration: none;
+ }
+
+#snow {
+  position: absolute;
+  width: 100%;
+  z-index: 10;
+  pointer-events: none;
+}
+
+.top-glow-area {
+  position: absolute;
+  width: 100%;
+  height: 500vh;
+  overflow: hidden;
+  background: #000;
+  z-index: -1;
+}
+
+.top-glow-1 {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: auto;
+  width: 700px;
+  height: 700px;
+  background: radial-gradient(circle, #08A7C7, transparent 90%);
+  filter: blur(130px);
+  pointer-events: none;
+  z-index: -1;
+  animation: drift2 16s infinite ease-in-out;
+}
+
+@keyframes drift2 {
+  0% { transform: translate(0, 0) scale(1); }
+  25% { transform: translate(250px, 600px) scale(3); }
+  50% { transform: translate(500px, 1200px) scale(5); }
+  75% { transform: translate(300px, 1800px) scale(4); }
+  75% { transform: translate(1200px, 600px) scale(4); }
+  100% { transform: translate(0, 0) scale(1); }
+}
+
+.website-container {
+  position: relative;
+  width: 100%;
+  z-index: 1;
+}
+
+.content-section {
+  display: flex;
+  padding: 0 10rem;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10rem;
+}
+
+@keyframes tronFlow {
+  0% {background-position: 50% 150%;}
+  50% {background-position: 50% 100%;}
+  100% {background-position: 50% 150%;}
+}
+
+.app-container {
+  width: 100%;
+  scroll-margin-top: 100px;
+}
+
+h2 {
+  font-weight: 600;
+  font-size: clamp(20px, 5vw, 36px);
+}
+
+@media (max-width: 1200px) {
+  .content-section {
+    padding: 0 5rem;
+  }
+}
+
+@media (max-width: 960px) {
+
+  .content-section {
+    padding: 0 2rem;
+    text-align: center;
+  }
+
+  .app-container {
+    width: 100%;
+  }
+
+  .section01-title {
+    width: 100%;
+  }
+
+  .section01-title p {
+    padding: 0;
+  }
+}
+
+
